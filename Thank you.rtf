@@ -1,0 +1,160 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2865
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww38200\viewh18440\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!doctype html>\
+<html lang="th">\
+<head>\
+  <meta charset="utf-8" />\
+  <meta name="viewport" content="width=device-width, initial-scale=1" />\
+  <title>Thank you \'95 LIFF Endpoint</title>\
+  <meta name="description" content="Minimal LIFF-enabled thank-you page for LINE + Vercel." />\
+  <style>\
+    :root\{--bg:#0f172a;--card:#111827;--text:#e5e7eb;--muted:#94a3b8;--accent:#22c55e;--danger:#ef4444\}\
+    html,body\{height:100%\}\
+    body\{margin:0;background:radial-gradient(1200px 700px at 10% -10%,#064e3b22,transparent),\
+                 radial-gradient(900px 600px at 110% 10%,#22c55e15,transparent),var(--bg);\
+         color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;\}\
+    .wrap\{min-height:100%;display:grid;place-items:center;padding:24px\}\
+    .card\{width:100%;max-width:720px;background:linear-gradient(180deg,#0b1220,#0b1220) padding-box,\
+                       linear-gradient(180deg,#22c55e55,#06b6d455) border-box;border:1px solid transparent;\
+          border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.35);padding:28px\}\
+    h1\{font-size:clamp(24px,2.4vw,36px);margin:0 0 8px\}\
+    p\{margin:6px 0;color:var(--muted)\}\
+    .grid\{display:grid;gap:16px\}\
+    @media(min-width:720px)\{.grid\{grid-template-columns:160px 1fr\}\}\
+    .avatar\{width:140px;height:140px;border-radius:20px;background:#0b1220;border:1px solid #334155;display:grid;place-items:center;overflow:hidden\}\
+    .avatar img\{width:100%;height:100%;object-fit:cover\}\
+    .kpi\{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px\}\
+    .pill\{border:1px dashed #334155;border-radius:999px;padding:8px 12px;font-size:14px;color:#cbd5e1\}\
+    .btns\{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px\}\
+    button,a.button\{appearance:none;border:0;background:var(--accent);color:#052e16;font-weight:700;padding:10px 14px;border-radius:12px;cursor:pointer\}\
+    a.button\{display:inline-flex;align-items:center;text-decoration:none\}\
+    .ghost\{background:#0b1220;color:#e5e7eb;border:1px solid #334155\}\
+    .danger\{background:var(--danger);color:#fff\}\
+    code\{background:#0b1220;border:1px solid #334155;color:#e5e7eb;padding:3px 6px;border-radius:6px\}\
+    .small\{font-size:12px;color:#94a3b8\}\
+    footer\{margin-top:18px;color:#64748b\}\
+  </style>\
+  <!-- Optional: Google Tag Manager (replace GTM-XXXXXXX). Keep if you use GTM. -->\
+  <!--\
+  <script>(function(w,d,s,l,i)\{w[l]=w[l]||[];w[l].push(\{'gtm.start':new Date().getTime(),event:'gtm.js'\});\
+  var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\
+  \})(window,document,'script','dataLayer','GTM-XXXXXXX');</script>\
+  -->\
+  <script>window.dataLayer=window.dataLayer||[];</script>\
+  <script src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>\
+</head>\
+<body>\
+  <!-- Optional: GTM noscript\
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>\
+  -->\
+  <div class="wrap">\
+    <div class="card">\
+      <h1>\uc0\u3586 \u3629 \u3610 \u3588 \u3640 \u3603 \u3588 \u3619 \u3633 \u3610 /\u3588 \u3656 \u3632  \u55356 \u57225 </h1>\
+      <p>\uc0\u3627 \u3609 \u3657 \u3634 \u3609 \u3637 \u3657 \u3648 \u3611 \u3655 \u3609  <strong>Endpoint URL</strong> \u3626 \u3635 \u3627 \u3619 \u3633 \u3610  LIFF \u3610 \u3609  Vercel \'97 \u3614 \u3619 \u3657 \u3629 \u3617  Track Event \u3614 \u3639 \u3657 \u3609 \u3600 \u3634 \u3609 \u3649 \u3621 \u3632 \u3604 \u3638 \u3591 \u3650 \u3611 \u3619 \u3652 \u3615 \u3621 \u3660 \u3612 \u3641 \u3657 \u3651 \u3594 \u3657 \u3592 \u3634 \u3585  LINE</p>\
+\
+      <div class="grid" id="profile">\
+        <div class="avatar" id="avatar"><span class="small">no image</span></div>\
+        <div>\
+          <p><strong id="displayName">\uc0\u3585 \u3635 \u3621 \u3633 \u3591 \u3650 \u3627 \u3621 \u3604 \u3594 \u3639 \u3656 \u3629 \'85</strong></p>\
+          <div class="kpi">\
+            <span class="pill">userId: <code id="userId">-</code></span>\
+            <span class="pill">liffId: <code id="liffIdView">-</code></span>\
+            <span class="pill">env: <code id="env">unknown</code></span>\
+          </div>\
+          <div class="btns">\
+            <button class="ghost" id="copyUser">\uc0\u3588 \u3633 \u3604 \u3621 \u3629 \u3585  userId</button>\
+            <button id="closeBtn">\uc0\u3611 \u3636 \u3604 \u3627 \u3609 \u3657 \u3634 \u3605 \u3656 \u3634 \u3591  (LIFF)</button>\
+            <a class="button" id="homeLink" href="/" target="_self">\uc0\u3585 \u3621 \u3633 \u3610 \u3627 \u3609 \u3657 \u3634 \u3649 \u3619 \u3585 </a>\
+            <button class="danger" id="debugBtn">Debug Event</button>\
+          </div>\
+          <p class="small">Tip: \uc0\u3626 \u3634 \u3617 \u3634 \u3619 \u3606 \u3626 \u3656 \u3591  <code>?liffId=YOUR_LIFF_ID</code> \u3617 \u3634 \u3585 \u3633 \u3610  URL \u3648 \u3614 \u3639 \u3656 \u3629  Override \u3588 \u3656 \u3634  LIFF ID \u3594 \u3633 \u3656 \u3623 \u3588 \u3619 \u3634 \u3623 </p>\
+        </div>\
+      </div>\
+\
+      <footer>\
+        <p class="small">\'a9 <span id="year"></span> LIFF Thank-you Endpoint \'95 Vercel-ready</p>\
+      </footer>\
+    </div>\
+  </div>\
+\
+  <script>\
+    // ---------- Config ----------\
+    const DEFAULT_LIFF_ID = 'YOUR_LIFF_ID'; // <- \uc0\u3651 \u3626 \u3656  LIFF ID \u3607 \u3637 \u3656 \u3652 \u3604 \u3657 \u3592 \u3634 \u3585  LINE Developers\
+    const params = new URLSearchParams(location.search);\
+    const LIFF_ID = params.get('liffId') || DEFAULT_LIFF_ID;\
+\
+    // ---------- Helpers ----------\
+    const $ = (id)=>document.getElementById(id);\
+    const setText=(id,txt)=>\{ const el=$(id); if(el) el.textContent = txt; \}\
+    const pushDL=(event, more=\{\})=>\{ window.dataLayer.push(\{ event, ...more \}); console.log('[DL]', event, more); \};\
+\
+    // ---------- UI Boot ----------\
+    setText('liffIdView', LIFF_ID);\
+    setText('year', new Date().getFullYear());\
+    setText('env', navigator.userAgent.includes('Line')? 'in-LINE' : 'external-browser');\
+\
+    // ---------- LIFF Init ----------\
+    async function boot() \{\
+      try \{\
+        await liff.init(\{ liffId: LIFF_ID \});\
+        pushDL('liff_init_success', \{ liffId: LIFF_ID \});\
+\
+        if (!liff.isLoggedIn()) \{\
+          pushDL('liff_login_redirect');\
+          return liff.login(\{ redirectUri: location.href \});\
+        \}\
+\
+        const prof = await liff.getProfile();\
+        setText('displayName', prof.displayName || '\uc0\u3612 \u3641 \u3657 \u3651 \u3594 \u3657  LINE');\
+        setText('userId', prof.userId || '-');\
+        const av = $('avatar');\
+        if (prof.pictureUrl) \{\
+          av.innerHTML = '';\
+          const img = new Image();\
+          img.src = prof.pictureUrl; img.alt = 'avatar';\
+          av.appendChild(img);\
+        \}\
+        pushDL('liff_profile_loaded', \{ userId: prof.userId \});\
+      \} catch (err) \{\
+        console.error('LIFF init error:', err);\
+        pushDL('liff_init_error', \{ message: String(err && err.message || err) \});\
+        setText('displayName', '\uc0\u3652 \u3617 \u3656 \u3626 \u3634 \u3617 \u3634 \u3619 \u3606 \u3650 \u3627 \u3621 \u3604  LIFF \u3652 \u3604 \u3657 ');\
+      \}\
+    \}\
+\
+    // ---------- CTA Handlers ----------\
+    $('copyUser').addEventListener('click', async () => \{\
+      const txt = $('userId').textContent.trim();\
+      try \{\
+        await navigator.clipboard.writeText(txt);\
+        pushDL('cta_copy_userid', \{ userId: txt \});\
+        $('copyUser').textContent = '\uc0\u3588 \u3633 \u3604 \u3621 \u3629 \u3585 \u3649 \u3621 \u3657 \u3623 ';\
+        setTimeout(()=> $('copyUser').textContent='\uc0\u3588 \u3633 \u3604 \u3621 \u3629 \u3585  userId', 1200);\
+      \} catch(e)\{ console.warn('Copy failed', e); \}\
+    \});\
+\
+    $('closeBtn').addEventListener('click', () => \{\
+      pushDL('cta_close_window');\
+      if (liff.isInClient()) \{\
+        liff.closeWindow();\
+      \} else \{\
+        window.close();\
+      \}\
+    \});\
+\
+    $('debugBtn').addEventListener('click', () => \{\
+      pushDL('debug_event_manual', \{ time: Date.now() \});\
+      alert('Pushed debug_event_manual to dataLayer');\
+    \});\
+\
+    // ---------- Start ----------\
+    pushDL('page_view', \{ path: location.pathname, search: location.search \});\
+    boot();\
+  </script>\
+</body>\
+</html>}
